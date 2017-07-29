@@ -18,10 +18,12 @@ struct moving_average {
 
 **From:**
 #define MAX_INPUT_VALUE 255
+
 **To:**
 #define MAX_INPUT_VALUE 63535
 
 **From:**
 static uint8_t array_avr[MAX_ARRAY_SIZE] = {0};
+
 **To:**
 static uint16_t array_avr[MAX_ARRAY_SIZE] = {0};
