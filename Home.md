@@ -3,6 +3,7 @@ Welcome to the fma wiki!
 How to change the input range?
 
 Example for 16 bits input value:
+
 **From:**
 struct moving_average {
     uint16_t sum:12;
