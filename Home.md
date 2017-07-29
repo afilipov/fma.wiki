@@ -5,12 +5,14 @@ How to change the input range?
 Example for 16 bits input value:
 
 **From:**
+
 struct moving_average {
     uint16_t sum:12;
     uint16_t pos: 4;
 };
 
 **To:**
+
 struct moving_average {
     uint32_t sum:28;
     uint32_t pos: 4;
