@@ -1,4 +1,4 @@
-Welcome to the fma wiki!
+# Welcome to the fma wiki!
 
 How to change the input range?
 
